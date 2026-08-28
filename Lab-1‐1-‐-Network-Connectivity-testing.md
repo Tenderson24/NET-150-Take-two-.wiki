@@ -1,1 +1,1 @@
-s
+The first thing I did was I had to turn off my firewall so I'll be able to ping this PC without any troubles.
