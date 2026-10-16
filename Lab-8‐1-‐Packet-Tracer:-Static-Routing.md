@@ -6,7 +6,7 @@ I faced no problems or difficulties this lab.
   
 ## Create entry for configuring static routes so that you can use it as a reference for future labs.
   
-To create a static route, use the "ip route" command followed by the ip addresses of the default gateways of the connections you need to make, followed by the subnet mask and the ip of the port that the connection will be coming from.
+To create a static route, use the "ip route" command followed by the ip addresses of the default gateways and subnet masks of the connections you need to make, followed by the ip of the port it will need to go to.
   
 <img width="459" height="60" alt="{944076BA-5A0F-4127-BA6B-26814EABECD0}" src="https://github.com/user-attachments/assets/b57a39c2-557e-4417-a1b7-a20db06d2358" />
   
